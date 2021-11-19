@@ -1,5 +1,5 @@
 # Theory
-## Fig. 2.1: 
+## Fig. 2.5: 
 
 
 # Methods
