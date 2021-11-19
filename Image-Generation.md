@@ -1,3 +1,7 @@
+# Theory
+
+# Methods
+
 This page details the process behind generating the plots shown in the methods section of the Thesis.
 
 Fig. 3.1: LIME Kernel Width Convergence Study:
@@ -32,4 +36,11 @@ Settings:
 
 
 Fig. 3.5: NN Performance (Lightly Damped):
+
+
+
+# Results
+
+
+
 
