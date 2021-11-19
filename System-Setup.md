@@ -33,8 +33,9 @@ matplotlib
 sys
 
 # List of all Installed Libraries
-| IPython                       | chunk                      | multiprocessing   | sympyprinting           |
+|                               |                            |                   |                         |
 |-------------------------------|----------------------------|-------------------|-------------------------|
+| IPython                       | chunk                      | multiprocessing   | sympyprinting           |
 | PIL                           | clang                      | nbclient          | symtable                |
 | PyQt5                         | cloudpickle                | nbconvert         | sys                     |
 | __future__                    | cmath                      | nbformat          | sysconfig               |
