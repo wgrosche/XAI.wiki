@@ -34,6 +34,7 @@ sys
 
 # List of all Installed Libraries
 | IPython                       | chunk                      | multiprocessing   | sympyprinting           |
+|-------------------------------|----------------------------|-------------------|-------------------------|
 | PIL                           | clang                      | nbclient          | symtable                |
 | PyQt5                         | cloudpickle                | nbconvert         | sys                     |
 | __future__                    | cmath                      | nbformat          | sysconfig               |
@@ -162,5 +163,3 @@ sys
 | cgi                           | mpl_interactions           | subprocess        |                         |
 | cgitb                         | msilib                     | sunau             |                         |
 | charset_normalizer            | msvcrt                     | symbol            |                         |
-
-
