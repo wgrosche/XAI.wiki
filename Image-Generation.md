@@ -49,4 +49,11 @@ This section details the process behind generating the results plots. The starti
 
 
 
+# Animations
+
+In order to generate the animations found in the final presentation:
+
+
+
+
 
