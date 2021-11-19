@@ -2,7 +2,7 @@
 
 This wiki details the process and theory behind the thesis found [here](https://github.com/wgrosche/XAI/tree/main/Writeup).
 
-The overleaf file is found [here] (https://www.overleaf.com/read/wwkyspdjyknv)
+The overleaf file is found [here](https://www.overleaf.com/read/wwkyspdjyknv)
 
 
 Slide Decks:
