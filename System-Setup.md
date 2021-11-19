@@ -2,35 +2,35 @@
 
 # Folder Structure
 
-Main
+* Main
 
-Main/ArraySubmission
-Main/ArraySubmission/Logs
-Main/ArraySubmission/Models
-Main/ArraySubmission/Models/TrainingHistory
-Main/ArraySubmission/Results
+* Main/ArraySubmission
+* Main/ArraySubmission/Logs
+* Main/ArraySubmission/Models
+* Main/ArraySubmission/Models/TrainingHistory
+* Main/ArraySubmission/Results
 
-Main/Images
+* Main/Images
 
 
 # Required Libraries
 
-numpy
-pandas
-os
-tqdm
-pickle
-sklearn
-scipy
-xgboost
-matplotlib
-seaborn
-mpl_interactions
-tensorflow
-shap
-lime
-matplotlib
-sys
+* numpy
+* pandas
+* os
+* tqdm
+* pickle
+* sklearn
+* scipy
+* xgboost
+* matplotlib
+* seaborn
+* mpl_interactions
+* tensorflow
+* shap
+* lime
+* matplotlib
+* sys
 
 # List of all Installed Libraries
 |                               |                            |                   |                         |
