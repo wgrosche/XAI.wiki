@@ -1,5 +1,17 @@
+All image generation was performed using the Plotting.ipynb Jupyter notebook.
+
+
 # Theory
-## Fig. 2.5: 
+## Fig. 2.5: Potentials that arise from the titular parameter configurations (α and β) of the Duffing Oscillator.
+
+This plot is the first generated plot in the file and remains consistent throughout for every parameter configuration.
+
+## Fig. 2.6: The generated datasets (xt,vt) for the potentials shown in Fig. 2.5. The generating parameter
+configuration of each dataset is listed in the title of the plot
+
+This is the second generated plot in the file and remains consistent throughout for every parameter configuration.
+
+
 
 
 # Methods
