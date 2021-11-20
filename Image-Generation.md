@@ -11,8 +11,34 @@ configuration of each dataset is listed in the title of the plot
 
 This is the second generated plot in the file and remains consistent throughout for every parameter configuration.
 
+## Fig. 2.7: Double well potential of the Dung Oscillator for  = 􀀀1;  = 1.
+
+The first plot after "generate input data".
+
+Configuration: 0,0
+
+## Fig. 2.8: The Dung oscillator for a system with ( = 􀀀1;  = 1; 
+ = 0:37;  = 0:3; ! = 1:2). This is the trajectory for a point starting at (1:0; 0:0).
+
+The second plot after "generate input data".
+
+Configuration: 0,0
+
+## Fig. 2.10: Generated data for the lightly damped ( = 􀀀1;  = 1;  = 0.37;  = 1.0; ! = 1.2) double well configuration. Orange: (x0; v0); Blue: (xt; vt). t is not shown and varies for each datapoint.
+
+The third plot after "generate input data".
+
+Configuration: 0,1
 
 
+
+
+
+## Fig. 2.9: Generated data for the lightly damped ( = 􀀀1;  = 1;  = 0:37;  = 0:3; ! = 1:2) double well configuration. Orange: (x0; v0); Blue: (xt; vt). t is not shown and varies for each datapoint.
+
+The third plot after "generate input data".
+
+Configuration: 0,0
 
 # Methods
 
