@@ -11,34 +11,41 @@ configuration of each dataset is listed in the title of the plot
 
 This is the second generated plot in the file and remains consistent throughout for every parameter configuration.
 
-## Fig. 2.7: Double well potential of the Dung Oscillator for  = 􀀀1;  = 1.
+## Fig. 2.7: Double well potential of the Duffng Oscillator...
 
 The first plot after "generate input data".
 
 Configuration: 0,0
 
-## Fig. 2.8: The Dung oscillator for a system with ( = 􀀀1;  = 1; 
- = 0:37;  = 0:3; ! = 1:2). This is the trajectory for a point starting at (1:0; 0:0).
+## Fig. 2.8: The Duffng oscillator for a system...
 
 The second plot after "generate input data".
 
 Configuration: 0,0
 
-## Fig. 2.10: Generated data for the lightly damped ( = 􀀀1;  = 1;  = 0.37;  = 1.0; ! = 1.2) double well configuration. Orange: (x0; v0); Blue: (xt; vt). t is not shown and varies for each datapoint.
+## Fig. 2.9: Generated data for the lightly...
+
+The third plot after "generate input data".
+
+Configuration: 0,0
+
+
+## Fig. 2.10: Generated data for the heavily...
 
 The third plot after "generate input data".
 
 Configuration: 0,1
 
+## Fig. 2.11: DNN Structure
+
+Made by hand in google slides.
 
 
+## Fig. 2.12: DNN Structure
+
+Made by hand in google slides.
 
 
-## Fig. 2.9: Generated data for the lightly damped ( = 􀀀1;  = 1;  = 0:37;  = 0:3; ! = 1:2) double well configuration. Orange: (x0; v0); Blue: (xt; vt). t is not shown and varies for each datapoint.
-
-The third plot after "generate input data".
-
-Configuration: 0,0
 
 # Methods
 
@@ -46,33 +53,30 @@ This section details the process behind generating the plots shown in the method
 
 ## Fig. 3.1: LIME Kernel Width Convergence Study:
 
-Generated using file:
+Section of Plotting.py titled LIME convergence study. 
 
-Settings:
-
-
+Configuration: 
+* discretise continuous=True
+* 0,1
 
 ## Fig. 3.2: LIME Kernel Width Convergence Study:
+Section of Plotting.py titled LIME convergence study. 
 
-Generated using file:
-
-Settings:
-
+Configuration: 
+* discretise continuous=False
+* 0,1
 
 
 ## Fig. 3.3: Gradient Explainer Step Size Convergence Study:
 
-Generated using file:
-
-Settings:
-
+Section of Plotting.py titled gradient convergence study.
 
 
 ## Fig. 3.4: NN Batch Size Convergence Study:
 
-Generated using file:
 
-Settings:
+Section of Plotting.py titled batch size convergence study.
+
 
 
 ## Fig. 3.5: NN Performance (Lightly Damped):
