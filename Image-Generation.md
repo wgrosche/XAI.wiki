@@ -369,11 +369,5 @@ Configuration:
 
 
 
-# Animations
-
-In order to generate the animations found in the final presentation:
-
-
-
 
 
