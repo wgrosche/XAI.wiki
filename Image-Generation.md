@@ -314,37 +314,61 @@ Model predictions plot section of Plotting.py
 Configuration:
 * 3,0
 
-## Fig. 4.25: NN Performance (Heavily Damped):
 
-Model performance plot section of Plotting.py
-
-Configuration:
-* 3,1
-
-## Fig. 4.26: NN Predictions (Heavily Damped):
-
-Model predictions plot section of Plotting.py
-
-Configuration:
-* 3,1
-
-
-## Fig. 4.20: Individual feature importance (Heavily damped, DNN)
+## Fig. 4.25: Individual feature importance (Lightly damped, simulation)
 
 Individual Feature importance plots section of the notebook.
 
 Configuration:
-* 2,1
-* Energy as feature
+* 3,0
+* Gamma as a feature
+
+## Fig. 4.26: Individual feature importance (Lightly damped, simulation)
+
+Individual Feature importance plots section of the notebook.
+
+Configuration:
+* 3,0
+* Gamma as a feature
+* Sorted by Gamma
 
 
-## Fig. 4.18: Aggregate feature importance (Heavily damped, simulation)
+## Fig. 4.27: Aggregate feature importance (Heavily damped, simulation)
 
 Aggregate Feature importance plots section of the notebook.
 
 Configuration:
-* 1,1
-* Random Feature
+* 3,1
+* Gamma as a feature
+
+## Fig. 4.28: Individual feature importance (Heavily damped, simulation)
+
+Individual Feature importance plots section of the notebook.
+
+Configuration:
+* 3,1
+* Gamma as a feature
+
+## Fig. 4.29: Individual feature importance (Heavily damped, simulation)
+
+Individual Feature importance plots section of the notebook.
+
+Configuration:
+* 3,1
+* Gamma as a feature
+* Sorted by Gamma
+
+
+## Fig. 4.30: XGBoost feature importance (Heavily damped, XGBoost)
+
+XGBooost plots section of the notebook.
+
+Configuration:
+* 3,1
+* Gamma as a feature
+
+
+
 # Animations
 
 In order to generate the animations found in the final presentation:
