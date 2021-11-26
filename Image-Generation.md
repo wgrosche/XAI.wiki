@@ -300,14 +300,51 @@ Configuration:
 * 2,1
 * Energy as feature
 
-## Fig. 3.7: NN Performance (Heavily Damped):
+## Fig. 4.23: NN Performance (Lightly Damped):
 
 Model performance plot section of Plotting.py
 
 Configuration:
-* 0,1
+* 3,0
+
+## Fig. 4.24: NN Predictions (Lightly Damped):
+
+Model predictions plot section of Plotting.py
+
+Configuration:
+* 3,0
+
+## Fig. 4.25: NN Performance (Heavily Damped):
+
+Model performance plot section of Plotting.py
+
+Configuration:
+* 3,1
+
+## Fig. 4.26: NN Predictions (Heavily Damped):
+
+Model predictions plot section of Plotting.py
+
+Configuration:
+* 3,1
 
 
+## Fig. 4.20: Individual feature importance (Heavily damped, DNN)
+
+Individual Feature importance plots section of the notebook.
+
+Configuration:
+* 2,1
+* Energy as feature
+
+
+## Fig. 4.18: Aggregate feature importance (Heavily damped, simulation)
+
+Aggregate Feature importance plots section of the notebook.
+
+Configuration:
+* 1,1
+* Random Feature
 # Animations
 
 In order to generate the animations found in the final presentation:
