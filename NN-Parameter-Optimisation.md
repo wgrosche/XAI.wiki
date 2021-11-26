@@ -1,1 +1,0 @@
-In order to optimise the neural networks(NN) we perform a grid search over the NN parameters and return a summary of the losses for these parameters.
